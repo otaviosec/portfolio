@@ -1,4 +1,4 @@
 ---
-title: "Segurança da Informação · Redes · Sistemas"
-description: "Trajetória técnica e acadêmica, projetos de redes e estudos em segurança da informação, Linux e programação."
+title: "Otávio Dias Leite · Segurança da Informação"
+description: "Programação e eletrônica sempre fizeram parte da minha trajetória. Hoje direciono minha formação técnica e meus projetos à especialização em Segurança da Informação (InfoSec), com base em redes, sistemas e hardware."
 ---
