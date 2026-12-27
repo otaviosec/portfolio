@@ -1,5 +1,5 @@
 baseURL="https://otavio-dias-leite.github.io/portfolio/"
-languageCode="pt-br"
+locale="pt-BR"
 title="Otávio Dias Leite — Segurança da Informação"
 enableRobotsTXT=true
 [params]
