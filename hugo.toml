@@ -1,7 +1,7 @@
-baseURL="https://otavio-dias-leite.github.io/portfolio/"
+baseURL="https://otaviosec.github.io/portfolio/"
 locale="pt-BR"
 title="Otávio Dias Leite — Segurança da Informação"
 enableRobotsTXT=true
 [params]
 description="Portfólio de Otávio Dias Leite: trajetória em programação e eletrônica, com foco atual em especialização em Segurança da Informação, redes e sistemas."
-blogURL="https://otavio-dias-leite.github.io/blog/"
+blogURL="https://otaviosec.github.io/blog/"
