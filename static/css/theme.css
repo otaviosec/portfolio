@@ -278,3 +278,61 @@ footer a,.footer-links a{color:#bdbdbd!important}
  box-shadow:0 0 18px rgba(229,57,53,.15);color:#fff;text-shadow:none;
 }
 @media(max-width:560px){.header nav a.site-nav-link{padding:8px 10px;font-size:8px}}
+
+
+/* Green accent identity — replaces the previous red palette. */
+:root{
+  color-scheme:dark;
+  --bg:#050806;--surface:#101713;--surface-2:#171f19;
+  --line:#29352d;--line-hi:#46594a;--text:#f2f7f3;--muted:#a3b0a6;
+  --blue:#16a34a;--blue-bright:#4ade80;--red:#16a34a;
+  --accent:#16a34a;--accent-bright:#4ade80;--glow:rgba(22,163,74,.2);
+}
+html{background:#050806!important}
+body{
+ color:#f2f7f3!important;background-color:#050806!important;
+ background-image:
+  radial-gradient(ellipse at 15% -15%,rgba(22,163,74,.12),transparent 43%),
+  radial-gradient(ellipse at 100% 42%,rgba(20,83,45,.09),transparent 38%),
+  linear-gradient(145deg,#050806,#0a100c 58%,#050806)!important;
+ background-attachment:fixed!important;
+}
+.header:after,.site-header:after,.contact-section:before,.aside-rule{
+ background:linear-gradient(90deg,#16a34a,rgba(74,222,128,.36) 52%,transparent 94%)!important;
+}
+.lock-icon,.bolt-icon{color:#16a34a!important;filter:drop-shadow(0 0 8px rgba(22,163,74,.55))!important}
+.logo-title small,.brand small,.eyebrow,.section-kicker,.section-heading>span,
+.aside-label,.hero-index span,.item-type,.project-topline,.post-meta,.post-arrow,
+.site-nav-link span,.article-content a,.detail-content a,.contact-action-icon,
+.contact-action-arrow,.copy-feedback{color:#4ade80!important}
+.status-dot{background:#16a34a!important;box-shadow:0 0 8px rgba(22,163,74,.7),0 0 18px rgba(22,163,74,.24)!important}
+.hero h1 span{color:#4ade80!important;text-shadow:0 0 24px rgba(74,222,128,.2)!important}
+.primary-link,.contact-section>a,.contact-action,.detail .back-link,.back-link,
+.article-end a,.site-nav-link{
+ border-color:rgba(22,163,74,.5)!important;
+ background:linear-gradient(110deg,rgba(22,163,74,.12),rgba(22,163,74,.025) 72%,transparent)!important;
+}
+.primary-link:hover,.contact-section>a:hover,.contact-action:hover,.contact-action:focus-visible,
+.detail .back-link:hover,.back-link:hover,.article-end a:hover,.site-nav-link:hover,
+.site-nav-link:focus-visible{
+ border-color:#4ade80!important;background:rgba(22,163,74,.14)!important;
+ box-shadow:0 0 18px rgba(22,163,74,.15)!important;
+}
+.section-heading>span{border-left-color:#16a34a!important;background:rgba(22,163,74,.08)!important}
+.education-item,.project-card,.post-card,.hero-aside{
+ border-color:#303b32!important;
+ background:linear-gradient(145deg,#171f19,#101713 68%,#141d16)!important;
+}
+.education-item:hover,.project-card:hover,.project-card:focus-visible,
+.post-card:hover,.post-card:focus-visible{
+ border-color:rgba(74,222,128,.72)!important;
+ background:linear-gradient(145deg,#17251b,#111a14 64%,#142219)!important;
+ box-shadow:inset 0 1px rgba(255,255,255,.06),0 0 0 1px rgba(22,163,74,.08),0 18px 36px rgba(0,0,0,.4)!important;
+}
+.project-card:before,.post-card:before{background:linear-gradient(180deg,#4ade80,#16a34a 65%,#14532d)!important}
+.item-marker{border-color:#16a34a!important;box-shadow:0 0 8px rgba(22,163,74,.24)!important}
+nav a:after{background:linear-gradient(90deg,#16a34a,#4ade80)!important}
+nav a:hover,nav a:focus-visible,footer a:hover,.footer-links a:hover{color:#4ade80!important}
+footer a,.footer-links a{color:#bdbdbd!important}
+:focus-visible{outline:2px solid #4ade80!important;outline-offset:4px!important}
+::selection{background:rgba(22,163,74,.32);color:#fff}
