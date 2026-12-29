@@ -1,7 +1,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
-  <defs><filter id="red-glow" x="-80%" y="-80%" width="260%" height="260%"><feGaussianBlur stdDeviation="3.2" result="blur"/><feFlood flood-color="#e53935" flood-opacity=".9"/><feComposite in2="blur" operator="in"/><feMerge><feMergeNode/><feMergeNode in="SourceGraphic"/></feMerge></filter></defs>
+  <defs><filter id="green-glow" x="-80%" y="-80%" width="260%" height="260%"><feGaussianBlur stdDeviation="3.2" result="blur"/><feFlood flood-color="#16a34a" flood-opacity=".9"/><feComposite in2="blur" operator="in"/><feMerge><feMergeNode/><feMergeNode in="SourceGraphic"/></feMerge></filter></defs>
   <rect width="64" height="64" rx="11" fill="#080505"/>
-  <path d="M20 29v-9a12 12 0 0 1 24 0v9" fill="none" stroke="#ff625e" stroke-width="6" stroke-linecap="round" filter="url(#red-glow)"/>
-  <rect x="13" y="27" width="38" height="29" rx="5" fill="#e53935" stroke="#ff625e" stroke-width="2" filter="url(#red-glow)"/>
+  <path d="M20 29v-9a12 12 0 0 1 24 0v9" fill="none" stroke="#4ade80" stroke-width="6" stroke-linecap="round" filter="url(#green-glow)"/>
+  <rect x="13" y="27" width="38" height="29" rx="5" fill="#16a34a" stroke="#4ade80" stroke-width="2" filter="url(#green-glow)"/>
   <circle cx="32" cy="40" r="4" fill="#080505"/><path d="M30 42h4l2 7h-8z" fill="#080505"/>
 </svg>
